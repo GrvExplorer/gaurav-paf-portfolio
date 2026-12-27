@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600" role="img" aria-label="EDITORIAL REEL — @TRUTHWARRIOR999">
+  <rect width="900" height="1600" fill="#181614"/>
+  
+        <line x1="450" y1="150" x2="450" y2="1420" stroke="#302C28" stroke-width="1.5" stroke-dasharray="6 8"/>
+        <rect x="64" y="64" width="772" height="1472" fill="none" stroke="#302C28" stroke-width="1.5"/>
+        <circle cx="450" cy="528" r="150" fill="none" stroke="#302C28" stroke-width="1.5"/>
+        <circle cx="450" cy="528" r="6" fill="#C2410C"/>
+        
+  <text x="110" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" letter-spacing="3" fill="#A8A29E">@TRUTHWARRIOR999</text>
+  <text x="790" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" letter-spacing="3" fill="#C2410C">REEL · 9:16</text>
+  <text x="110" y="828" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" letter-spacing="2.5" fill="#C2410C">RESERVED LIVE SLOT · 01</text>
+  <text x="110" y="896" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="400" fill="#F7F4EE">EDITORIAL REEL</text>
+  <text x="110" y="968" font-family="system-ui, -apple-system, sans-serif" font-size="30" fill="#A8A29E">Direct Acharya Prashant hook cut.</text>
+  <line x1="110" y1="1435" x2="790" y2="1435" stroke="#302C28" stroke-width="1"/>
+  <text x="110" y="1488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" letter-spacing="2" fill="#A8A29E">LOGIN WALL FALLBACK · POPULATE VIA sync:ig</text>
+</svg>

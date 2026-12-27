@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ease-editorial: cubic-bezier(0.2, 0, 0, 1);
+  --ease-premium: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, sans-serif;
+  background-color: #f7f4ee;
+  color: #151413;
+  overflow-x: hidden;
+}
+
+.font-editorial {
+  font-family: 'Instrument Serif', 'Noto Sans Devanagari', Georgia, serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Tactile editorial card transition (Premium motion personality: 0% bounce) */
+.editorial-card {
+  transition: transform 280ms var(--ease-editorial), border-color 220ms var(--ease-editorial),
+    box-shadow 280ms var(--ease-editorial);
+}
+
+.editorial-card:hover {
+  transform: translateY(-3px);
+  border-color: #c8bfb0;
+  box-shadow: 0 12px 28px -12px rgba(21, 20, 19, 0.12);
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Clean 1-Page Print Dossier Stylesheet */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #151413 !important;
+    font-size: 10pt !important;
+  }
+  header,
+  .no-print,
+  [role='dialog'] {
+    display: none !important;
+  }
+  section {
+    padding-top: 10pt !important;
+    padding-bottom: 10pt !important;
+    break-inside: avoid;
+  }
+  a {
+    color: #151413 !important;
+    text-decoration: underline !important;
+  }
+}

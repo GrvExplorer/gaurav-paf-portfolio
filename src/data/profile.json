@@ -1,0 +1,37 @@
+{
+  "candidate": {
+    "name": "Gaurav",
+    "roleTitle": "Gita Participant — AI-Assisted Video Editor & Graphic Designer",
+    "education": "B.Com, Pandit Ravishankar Shukla University (PRSU), Raipur",
+    "languages": ["Hindi (Native)", "English (Fluent)"],
+    "location": "Raipur, Chhattisgarh, India",
+    "availability": "Remote-ready, full attendance for all 7 days, adaptable as required",
+    "email": "vermajigaurav6@gmail.com",
+    "phone": "+91 88188 18806",
+    "phoneRaw": "8818818806",
+    "foundationUrl": "https://acharyaprashant.org/"
+  },
+  "targetProgram": {
+    "organization": "PrashantAdvait Foundation (Acharya Prashant)",
+    "programName": "7-Day Free Online Social Media Bootcamp",
+    "eligibility": "Exclusively for Gita Participants",
+    "themeQuote": "Conditions are never fulfilled, because the one who sets conditions never changes."
+  },
+  "pages": {
+    "truthwarrior999": {
+      "handle": "@truthwarrior999",
+      "displayName": "Truth Warrior",
+      "url": "https://www.instagram.com/truthwarrior999/",
+      "angle": "Sharp Acharya Prashant editorial reels — direct hook framing, crisp Hindi/English subtitles, and unadorned clarity.",
+      "audienceFocus": "Scroll-stopping self-inquiry for young viewers caught in distraction and social conditioning."
+    },
+    "solvermindset": {
+      "handle": "@solvermindset",
+      "displayName": "Gaurav | Acharya Prashant Gita",
+      "url": "https://www.instagram.com/solvermindset/",
+      "angle": "Gita-rooted reels and editorial quote carousels dissecting everyday mental traps — fear, motivation, disruption, and hidden prices.",
+      "audienceFocus": "Students and young professionals seeking grounded clarity and entry into Acharya Prashant's Live Gita Sessions.",
+      "verifiedSnapshot": "2.5L views in 30 days across 10 posts"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600" role="img" aria-label="TOP POST #1 — @SOLVERMINDSET">
+  <rect width="900" height="1600" fill="#151413"/>
+  
+        <line x1="450" y1="150" x2="450" y2="1420" stroke="#2E2B28" stroke-width="1.5" stroke-dasharray="6 8"/>
+        <rect x="64" y="64" width="772" height="1472" fill="none" stroke="#2E2B28" stroke-width="1.5"/>
+        <circle cx="450" cy="528" r="150" fill="none" stroke="#2E2B28" stroke-width="1.5"/>
+        <circle cx="450" cy="528" r="6" fill="#C2410C"/>
+        
+  <text x="110" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" letter-spacing="3" fill="#A8A29E">@SOLVERMINDSET</text>
+  <text x="790" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" letter-spacing="3" fill="#C2410C">TOP POST 01 · 9:16</text>
+  <text x="110" y="828" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" letter-spacing="2.5" fill="#C2410C">VERIFIED PERMALINK · /p/Dg5ocQlq85P</text>
+  <text x="110" y="896" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="400" fill="#F7F4EE">TOP POST #1</text>
+  <text x="110" y="968" font-family="system-ui, -apple-system, sans-serif" font-size="30" fill="#A8A29E">Click to open live Instagram embed &amp; dossier.</text>
+  <line x1="110" y1="1435" x2="790" y2="1435" stroke="#2E2B28" stroke-width="1"/>
+  <text x="110" y="1488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" letter-spacing="2" fill="#A8A29E">DIRECT LINK VERIFIED · OPEN IN SCREENING ROOM</text>
+</svg>

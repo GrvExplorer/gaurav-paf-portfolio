@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600" role="img" aria-label="MOTIVATION — @SOLVERMINDSET">
+  <rect width="900" height="1600" fill="#1B1917"/>
+  
+        <rect x="64" y="64" width="772" height="1472" fill="none" stroke="#332F2B" stroke-width="1.5"/>
+        <line x1="64" y1="672" x2="836" y2="672" stroke="#B84314" stroke-width="2" opacity="0.8"/>
+        <line x1="64" y1="704" x2="836" y2="704" stroke="#332F2B" stroke-width="1"/>
+        <rect x="110" y="368" width="680" height="120" fill="none" stroke="#332F2B" stroke-width="1"/>
+        
+  <text x="110" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" letter-spacing="3" fill="#A8A29E">@SOLVERMINDSET</text>
+  <text x="790" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" letter-spacing="3" fill="#B84314">REEL · 9:16</text>
+  <text x="110" y="828" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" letter-spacing="2.5" fill="#B84314">VERIFIED SNAPSHOT · 27.1K VIEWS</text>
+  <text x="110" y="896" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="400" fill="#F7F4EE">MOTIVATION</text>
+  <text x="110" y="968" font-family="system-ui, -apple-system, sans-serif" font-size="30" fill="#A8A29E">Borrowed fuel burns out. Clarity stays.</text>
+  <line x1="110" y1="1435" x2="790" y2="1435" stroke="#332F2B" stroke-width="1"/>
+  <text x="110" y="1488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" letter-spacing="2" fill="#A8A29E">AWAITING LIVE THUMBNAIL · RUN npm run sync:ig</text>
+</svg>
