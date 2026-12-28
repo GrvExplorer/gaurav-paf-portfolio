@@ -4,3 +4,4 @@ dist
 cookies.txt
 qa_screenshots
 *.log
+.vercel
